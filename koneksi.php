@@ -1,7 +1,7 @@
 <?php
 $host = "localhost";
 $user = "root";
-$pass = ""; // kosongkan jika menggunakan XAMPP bawaan
+$pass = "";
 $db   = "service_komputer";
 
 $koneksi = mysqli_connect($host, $user, $pass, $db);

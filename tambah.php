@@ -1,7 +1,6 @@
 <?php
 include 'koneksi.php';
 
-// Jika tombol simpan ditekan
 if (isset($_POST['simpan'])) {
     $nama = $_POST['nama_pelanggan'];
     $keluhan = $_POST['keluhan'];
@@ -13,7 +12,7 @@ if (isset($_POST['simpan'])) {
               VALUES ('$nama', '$keluhan', '$tanggal', '$status', '$teknisi')";
     
     if (mysqli_query($koneksi, $query)) {
-        header("Location: index.php"); // Kembali ke halaman utama jika sukses
+        header("Location: index.php");
     }
 }
 ?>
